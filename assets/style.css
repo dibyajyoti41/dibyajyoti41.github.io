@@ -370,7 +370,7 @@ hr {
   right: 0;
   top: .3rem;
   font-size: .78rem;
-  font-variant: small-caps;
+  font-style: italic;
   letter-spacing: .06em;
   color: var(--accent);
   font-family: "Source Sans 3", system-ui, sans-serif;
