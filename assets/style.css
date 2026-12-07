@@ -365,6 +365,17 @@ hr {
 }
 .timeline .title { font-weight: 600; }
 .timeline .place { display: block; color: var(--muted); font-style: italic; }
+.timeline .award {
+  position: absolute;
+  right: 0;
+  top: .3rem;
+  font-size: .78rem;
+  font-variant: small-caps;
+  letter-spacing: .06em;
+  color: var(--accent);
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  font-weight: 600;
+}
 .timeline .detail { display: block; color: var(--muted); margin-top: .25rem; font-size: .95rem; }
 
 /* Gallery */
